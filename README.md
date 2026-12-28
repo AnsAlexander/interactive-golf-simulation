@@ -19,7 +19,7 @@ Clone or download this repository, open a terminal in the project folder, and ru
 
 ```bash
 mkdir -p out
-javac -d out src/*.java
+javac -d out *.java
 java -cp out GolfGame
 ```
 
@@ -42,9 +42,9 @@ These are simplified simulation parameters, not real-world distance recommendati
 
 | File | Responsibility |
 | --- | --- |
-| `src/GolfGame.java` | Main game loop, player input, hole progression and final scoring |
-| `src/GolfHole.java` | Stores hole number, remaining distance, par and stroke count |
-| `src/GolfClub.java` | Configures club-specific ranges and generates randomized shots |
+| `GolfGame.java` | Main game loop, player input, hole progression and final scoring |
+| `GolfHole.java` | Stores hole number, remaining distance, par and stroke count |
+| `GolfClub.java` | Configures club-specific ranges and generates randomized shots |
 
 ## Skills demonstrated
 
